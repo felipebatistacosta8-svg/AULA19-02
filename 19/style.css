@@ -1,0 +1,43 @@
+/* Cor de fundo da página */
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Estilo do título principal */
+h1 {
+    color: blue;
+}
+
+/* Estilo dos subtítulos */
+h2 {
+    color: darkgreen;
+}
+
+/* Estilo dos parágrafos */
+p {
+    font-size: 18px;
+}
+
+/* Estilo da lista */
+ul {
+    list-style-type: square;
+}
+
+/* Estilo do link */
+a {
+    color: red;
+    text-decoration: none;
+}
+
+/* Quando passa o mouse no link */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Estilo da imagem */
+img {
+    margin-top: 10px;
+    border: 2px solid black;
+}
